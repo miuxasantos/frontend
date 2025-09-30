@@ -1,1 +1,21 @@
 <p>cliente-cadastrar works!</p>
+
+<p-toast />
+
+<form [formGroup="formularioCliente"]>
+    <div>
+        <input formControlName="nome"></input>
+    </div>
+    <div>
+        <input formControlCpf="cpf"></input>
+    </div>
+    <div>
+        <button type="submit" pButton severity="success" click(() => salvarCliente())>
+            <span>Salvar</span>
+        </button>
+
+        <button type="button" pButton severity="danger">
+            <span>Cancelar</span>
+        </button>
+    </div>
+</form>
